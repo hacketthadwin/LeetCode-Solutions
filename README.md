@@ -121,6 +121,7 @@
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/hacketthadwin/LeetCode-Solutions/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 | [2540-minimum-common-value](https://github.com/hacketthadwin/LeetCode-Solutions/tree/main/2540-minimum-common-value/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/hacketthadwin/LeetCode-Solutions/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/hacketthadwin/LeetCode-Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -527,6 +528,7 @@
 | [3499-maximize-active-section-with-trade-i](https://github.com/hacketthadwin/LeetCode-Solutions/tree/main/3499-maximize-active-section-with-trade-i/) | Medium |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/hacketthadwin/LeetCode-Solutions/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/hacketthadwin/LeetCode-Solutions/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/hacketthadwin/LeetCode-Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
